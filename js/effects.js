@@ -233,43 +233,38 @@
   }
 
   function renderWeatherBanner(temp, weatherInfo, tip, windSpeed) {
-    // Determine base path (for pages in subdirectories)
-    var basePath = '';
-    if (window.location.pathname.indexOf('/blog/') !== -1 || window.location.pathname.indexOf('/locations/') !== -1) {
-      basePath = '../';
-    }
-
-    var banner = document.createElement('div');
-    banner.className = 'weather-banner weather-loading';
-    banner.id = 'weather-banner';
-
-    banner.innerHTML = '<div class="max-w-7xl mx-auto px-4 py-2 flex items-center justify-between flex-wrap gap-2">' +
-      '<div class="flex items-center gap-3 text-white text-sm">' +
-        '<span class="weather-icon text-lg">' + weatherInfo.icon + '</span>' +
-        '<span class="temp-display font-bold text-base">' + temp + '\u00B0F</span>' +
-        '<span class="text-blue-300 hidden sm:inline">' + weatherInfo.desc + '</span>' +
-        '<span class="text-blue-400 hidden md:inline">Wind: ' + windSpeed + ' mph</span>' +
-        '<span class="text-blue-300/60 hidden sm:inline mx-1">|</span>' +
-        '<span class="text-blue-200 text-xs sm:text-sm">' + tip.text + '</span>' +
-      '</div>' +
-      '<a href="' + basePath + tip.href + '" class="text-xs font-bold uppercase tracking-wide px-3 py-1 rounded-full transition whitespace-nowrap ' +
-        (tip.type === 'freeze' ? 'bg-accent/20 text-accent hover:bg-accent/30' :
-         tip.type === 'heat' ? 'bg-cta/20 text-orange-300 hover:bg-cta/30' :
-         'bg-white/10 text-blue-200 hover:bg-white/20') + '">' +
-        tip.cta +
-      '</a>' +
-    '</div>';
-
-    // Insert after the top bar (first .bg-primary div)
+    // Inject weather into the existing top utility bar instead of creating a new banner
     var topBar = document.querySelector('.bg-primary');
-    if (topBar && topBar.parentNode) {
-      topBar.parentNode.insertBefore(banner, topBar.nextSibling);
-      // Trigger animation
-      requestAnimationFrame(function() {
-        banner.classList.remove('weather-loading');
-        banner.classList.add('weather-loaded');
-      });
+    if (!topBar) return;
+
+    var innerContainer = topBar.querySelector('.max-w-7xl');
+    if (!innerContainer) return;
+
+    // Find the phone link and emergency button area
+    // Insert weather snippet between phone and emergency CTA
+    var weatherSnippet = document.createElement('span');
+    weatherSnippet.className = 'hidden sm:flex items-center gap-2 text-blue-200 text-xs';
+    weatherSnippet.style.opacity = '0';
+    weatherSnippet.style.transition = 'opacity 0.5s ease';
+    weatherSnippet.innerHTML =
+      '<span class="text-blue-400">|</span>' +
+      '<span class="weather-icon">' + weatherInfo.icon + '</span>' +
+      '<span class="temp-display font-semibold text-white">' + temp + '\u00B0F</span>' +
+      '<span class="text-blue-300">' + weatherInfo.desc + '</span>';
+
+    // Try to insert after the phone link
+    var phoneLink = innerContainer.querySelector('a[href="tel:9705563249"]');
+    if (phoneLink) {
+      phoneLink.parentNode.insertBefore(weatherSnippet, phoneLink.nextSibling);
+    } else {
+      // Fallback: prepend to container
+      innerContainer.insertBefore(weatherSnippet, innerContainer.firstChild);
     }
+
+    // Fade in
+    requestAnimationFrame(function() {
+      weatherSnippet.style.opacity = '1';
+    });
   }
 
 
