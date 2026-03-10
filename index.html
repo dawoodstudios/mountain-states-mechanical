@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mountain States Mechanical | HVAC Repair & Installation | Northern Colorado</title>
+  <meta name="description" content="Mountain States Mechanical provides expert HVAC repair, installation, and maintenance in Northern Colorado. Serving Windsor, Fort Collins, Loveland, Greeley and surrounding areas. Call 970-556-3249.">
+  <meta name="keywords" content="HVAC repair Northern Colorado, AC repair Fort Collins, furnace repair Windsor, heating and cooling Loveland, HVAC contractor Greeley, emergency HVAC service">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mountainstatesmechanical.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Mountain States Mechanical | Northern Colorado's Trusted HVAC Team">
+  <meta property="og:description" content="Expert HVAC repair, installation, and maintenance for homes and businesses across Northern Colorado. Same-day service available.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mountainstatesmechanical.com/">
+  <meta property="og:image" content="https://mountainstatesmechanical.com/images/og-image.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Mountain States Mechanical">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mountain States Mechanical | Northern Colorado HVAC">
+  <meta name="twitter:description" content="Expert HVAC repair, installation, and maintenance across Northern Colorado.">
+  <meta name="twitter:image" content="https://mountainstatesmechanical.com/images/og-image.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0C2340',
+            'primary-light': '#1a3a5c',
+            accent: '#29ABE2',
+            'accent-hover': '#1E8FC0',
+            'accent-light': '#EBF7FD',
+            cta: '#F47920',
+            'cta-hover': '#d9691c',
+            warm: '#F9FAFB',
+          },
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            sans: ['DM Sans', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Site Effects -->
+  <link rel="stylesheet" href="css/effects.css">
+
+  <!-- Schema.org LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HVACBusiness",
+    "name": "Mountain States Mechanical LLC",
+    "image": "https://mountainstatesmechanical.com/images/logo-icon.png",
+    "url": "https://mountainstatesmechanical.com",
+    "telephone": "+19705563249",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Windsor, CO",
+      "addressLocality": "Windsor",
+      "addressRegion": "CO",
+      "postalCode": "80550",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 40.4775,
+      "longitude": -104.9014
+    },
+    "areaServed": [
+      {"@type": "City", "name": "Windsor"},
+      {"@type": "City", "name": "Fort Collins"},
+      {"@type": "City", "name": "Loveland"},
+      {"@type": "City", "name": "Greeley"},
+      {"@type": "City", "name": "Johnstown"},
+      {"@type": "City", "name": "Timnath"},
+      {"@type": "City", "name": "Berthoud"},
+      {"@type": "City", "name": "Wellington"},
+      {"@type": "City", "name": "Severance"}
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+        "opens": "07:00",
+        "closes": "19:00"
+      }
+    ],
+    "founder": {
+      "@type": "Person",
+      "name": "Christopher Legerski"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "HVAC Services",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AC Repair"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AC Installation"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Furnace Repair"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Furnace Installation"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "HVAC Maintenance"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Emergency HVAC Service"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Commercial HVAC"}}
+      ]
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "reviewCount": "127"
+    }
+  }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    .service-card:hover { transform: translateY(-4px); }
+    .service-card { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body class="font-sans antialiased text-gray-800 bg-white">
+
+  <!-- ========== TOP BAR ========== -->
+  <div class="bg-primary text-white text-sm">
+    <div class="max-w-7xl mx-auto px-4 py-2.5 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex items-center gap-4 flex-wrap justify-center">
+        <a href="tel:9705563249" class="flex items-center gap-1.5 hover:text-accent transition font-medium">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          970-556-3249
+        </a>
+        <span class="hidden sm:inline text-blue-300">|</span>
+        <span class="hidden sm:flex items-center gap-1.5">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          Mon-Sat 7AM-7PM
+        </span>
+        <span class="hidden sm:inline text-blue-300">|</span>
+        <span class="hidden sm:inline">Serving Northern Colorado</span>
+      </div>
+      <a href="tel:9705563249" class="bg-cta hover:bg-cta-hover text-white px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wide transition">
+        Emergency? Call Now
+      </a>
+    </div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header id="navbar" class="sticky top-0 bg-white/95 backdrop-blur-sm shadow-sm z-50">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex items-center justify-between py-4">
+        <a href="index.html" class="flex items-center gap-3">
+          <img src="images/logo-icon.png" alt="Mountain States Mechanical" class="h-12 md:h-16 w-auto shrink-0">
+          <div class="h-10 md:h-12 w-px bg-slate-300"></div>
+          <div class="flex flex-col leading-[0.95]">
+            <span class="font-heading text-[11px] md:text-xs font-semibold uppercase tracking-[0.16em] text-slate-600">Mountain States</span>
+            <span class="font-heading text-base md:text-[1.35rem] font-bold uppercase tracking-[0.05em] text-primary">Mechanical</span>
+            <span class="mt-0.5 text-[9px] md:text-[11px] font-medium tracking-[0.12em] text-slate-400 uppercase">Heating / Cooling</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-8">
+          <a href="index.html" class="text-primary font-semibold hover:text-accent transition">Home</a>
+          <a href="about.html" class="text-gray-600 hover:text-accent transition">About</a>
+          <div class="relative group">
+            <button class="text-gray-600 hover:text-accent transition flex items-center gap-1">
+              Services
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="absolute top-full left-0 pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+              <div class="bg-white rounded-lg shadow-xl border border-gray-100 py-2 w-56">
+                <a href="ac-repair.html" class="block px-4 py-2.5 text-gray-600 hover:bg-accent-light hover:text-accent transition">AC Repair</a>
+                <a href="ac-installation.html" class="block px-4 py-2.5 text-gray-600 hover:bg-accent-light hover:text-accent transition">AC Installation</a>
+                <a href="furnace-repair.html" class="block px-4 py-2.5 text-gray-600 hover:bg-accent-light hover:text-accent transition">Furnace Repair</a>
+                <a href="furnace-installation.html" class="block px-4 py-2.5 text-gray-600 hover:bg-accent-light hover:text-accent transition">Furnace Installation</a>
+                <a href="hvac-maintenance.html" class="block px-4 py-2.5 text-gray-600 hover:bg-accent-light hover:text-accent transition">HVAC Maintenance</a>
+                <a href="emergency.html" class="block px-4 py-2.5 text-gray-600 hover:bg-accent-light hover:text-accent transition">Emergency Service</a>
+                <a href="commercial.html" class="block px-4 py-2.5 text-gray-600 hover:bg-accent-light hover:text-accent transition">Commercial HVAC</a>
+              </div>
+            </div>
+          </div>
+          <a href="#locations" class="text-gray-600 hover:text-accent transition">Locations</a>
+          <a href="blog.html" class="text-gray-600 hover:text-accent transition">Blog</a>
+          <a href="contact.html" class="text-gray-600 hover:text-accent transition">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-4">
+          <a href="tel:9705563249" class="hidden md:flex items-center gap-2 bg-cta hover:bg-cta-hover text-white px-5 py-2.5 rounded-lg font-semibold transition text-sm">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            970-556-3249
+          </a>
+          <button id="mobile-toggle" class="lg:hidden text-primary p-2" aria-label="Toggle menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden pb-4">
+        <nav class="flex flex-col gap-1">
+          <a href="index.html" class="px-4 py-3 rounded-lg text-primary font-semibold bg-accent-light">Home</a>
+          <a href="about.html" class="px-4 py-3 rounded-lg text-gray-600 hover:bg-gray-50">About</a>
+          <div>
+            <button id="mobile-services-toggle" class="w-full px-4 py-3 rounded-lg text-gray-600 hover:bg-gray-50 flex items-center justify-between">
+              Services
+              <svg class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div id="mobile-services-menu" class="hidden pl-4">
+              <a href="ac-repair.html" class="block px-4 py-2.5 text-gray-500 hover:text-accent">AC Repair</a>
+              <a href="ac-installation.html" class="block px-4 py-2.5 text-gray-500 hover:text-accent">AC Installation</a>
+              <a href="furnace-repair.html" class="block px-4 py-2.5 text-gray-500 hover:text-accent">Furnace Repair</a>
+              <a href="furnace-installation.html" class="block px-4 py-2.5 text-gray-500 hover:text-accent">Furnace Installation</a>
+              <a href="hvac-maintenance.html" class="block px-4 py-2.5 text-gray-500 hover:text-accent">HVAC Maintenance</a>
+              <a href="emergency.html" class="block px-4 py-2.5 text-gray-500 hover:text-accent">Emergency Service</a>
+              <a href="commercial.html" class="block px-4 py-2.5 text-gray-500 hover:text-accent">Commercial HVAC</a>
+            </div>
+          </div>
+          <a href="#locations" class="px-4 py-3 rounded-lg text-gray-600 hover:bg-gray-50">Locations</a>
+          <a href="blog.html" class="px-4 py-3 rounded-lg text-gray-600 hover:bg-gray-50">Blog</a>
+          <a href="contact.html" class="px-4 py-3 rounded-lg text-gray-600 hover:bg-gray-50">Contact</a>
+          <a href="tel:9705563249" class="mx-4 mt-2 bg-cta text-white text-center py-3 rounded-lg font-semibold">Call 970-556-3249</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="relative bg-primary overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute inset-0" style="background-image: url('data:image/svg+xml,%3Csvg width=&quot;60&quot; height=&quot;60&quot; viewBox=&quot;0 0 60 60&quot; xmlns=&quot;http://www.w3.org/2000/svg&quot;%3E%3Cg fill=&quot;none&quot; fill-rule=&quot;evenodd&quot;%3E%3Cg fill=&quot;%23ffffff&quot; fill-opacity=&quot;0.4&quot;%3E%3Cpath d=&quot;M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z&quot;/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+    </div>
+    <div class="relative max-w-7xl mx-auto px-4 py-20 md:py-28 lg:py-32">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 bg-white/10 text-accent px-4 py-1.5 rounded-full text-sm font-semibold mb-6">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          Rated 4.9/5 by Northern Colorado Homeowners
+        </div>
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-black text-white leading-tight mb-6">
+          Northern Colorado's Most Trusted
+          <span class="text-accent"> HVAC Team</span>
+        </h1>
+        <p class="text-lg md:text-xl text-blue-200 mb-10 max-w-2xl leading-relaxed">
+          When your <a href="furnace-repair.html" class="underline decoration-white/30 hover:decoration-white">heating</a> or <a href="ac-repair.html" class="underline decoration-white/30 hover:decoration-white">cooling system</a> needs attention, you want someone you can count on. Mountain States Mechanical has been keeping Northern Colorado homes and businesses comfortable with honest, reliable HVAC service.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="contact.html" class="bg-cta hover:bg-cta-hover text-white px-8 py-4 rounded-lg font-bold text-lg transition shadow-lg shadow-orange-500/25 text-center">
+            Schedule Service Today
+          </a>
+          <a href="tel:9705563249" class="border-2 border-white/30 hover:border-white text-white px-8 py-4 rounded-lg font-bold text-lg transition text-center flex items-center justify-center gap-2">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            Call 970-556-3249
+          </a>
+        </div>
+        <div class="flex flex-wrap items-center gap-6 mt-10 text-sm text-blue-300">
+          <span class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            Same-Day Service
+          </span>
+          <span class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            Free Estimates
+          </span>
+          <span class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            100% Satisfaction Guarantee
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TRUST BAR ========== -->
+  <section class="bg-white border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 py-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <div class="flex items-center gap-1.5">
+          <div class="w-12 h-12 bg-accent-light rounded-xl flex items-center justify-center flex-shrink-0">
+            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <div>
+            <p class="font-bold text-primary text-sm">Licensed & Insured</p>
+            <p class="text-xs text-gray-500">Fully certified technicians</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <div class="w-12 h-12 bg-accent-light rounded-xl flex items-center justify-center flex-shrink-0">
+            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 10h4.764a2 2 0 011.789 2.894l-3.5 7A2 2 0 0115.263 21h-4.017c-.163 0-.326-.02-.485-.06L7 20m7-10V5a2 2 0 00-2-2h-.095c-.5 0-.905.405-.905.905 0 .714-.211 1.412-.608 2.006L7 11v9m7-10h-2M7 20H5a2 2 0 01-2-2v-6a2 2 0 012-2h2.5"/></svg>
+          </div>
+          <div>
+            <p class="font-bold text-primary text-sm">100% Satisfaction</p>
+            <p class="text-xs text-gray-500">Guaranteed on every job</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <div class="w-12 h-12 bg-accent-light rounded-xl flex items-center justify-center flex-shrink-0">
+            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <div>
+            <p class="font-bold text-primary text-sm">Same-Day Service</p>
+            <p class="text-xs text-gray-500">Fast response when you need it</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <div class="w-12 h-12 bg-accent-light rounded-xl flex items-center justify-center flex-shrink-0">
+            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <div>
+            <p class="font-bold text-primary text-sm">Locally Owned</p>
+            <p class="text-xs text-gray-500">Your neighbors since day one</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section id="services" class="py-20 bg-warm">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center mb-14">
+        <span class="text-accent font-semibold text-sm uppercase tracking-wider">What We Do</span>
+        <h2 class="font-heading text-3xl md:text-4xl font-extrabold text-primary mt-2">HVAC Services for Every Need</h2>
+        <p class="text-gray-600 mt-4 max-w-2xl mx-auto">From routine maintenance to emergency repairs, we have you covered. Every service comes with upfront pricing and our 100% satisfaction guarantee.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <a href="ac-repair.html" class="service-card bg-white rounded-xl p-8 shadow-sm hover:shadow-xl border border-gray-100 block">
+          <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold text-primary mb-2">AC Repair</h3>
+          <p class="text-gray-600 text-sm leading-relaxed mb-4">AC not cooling? Our certified technicians diagnose and fix all makes and models fast. We get your comfort back the same day in most cases.</p>
+          <span class="text-accent font-semibold text-sm flex items-center gap-1">Learn More <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></span>
+        </a>
+        <a href="ac-installation.html" class="service-card bg-white rounded-xl p-8 shadow-sm hover:shadow-xl border border-gray-100 block">
+          <div class="w-14 h-14 bg-blue-50 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+          </div>
+          <h3 class="text-xl font-bold text-primary mb-2">AC Installation</h3>
+          <p class="text-gray-600 text-sm leading-relaxed mb-4">Upgrade to a high-efficiency system and save on energy bills. We help you choose the right unit for your home and install it right the first time.</p>
+          <span class="text-accent font-semibold text-sm flex items-center gap-1">Learn More <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></span>
+        </a>
+        <a href="furnace-repair.html" class="service-card bg-white rounded-xl p-8 shadow-sm hover:shadow-xl border border-gray-100 block">
+          <div class="w-14 h-14 bg-orange-50 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 16.09 5.777 17.656 7.343A7.975 7.975 0 0120 13a7.975 7.975 0 01-2.343 5.657z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.879 16.121A3 3 0 1012.015 11L11 14H9c0 .768.293 1.536.879 2.121z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold text-primary mb-2">Furnace Repair</h3>
+          <p class="text-gray-600 text-sm leading-relaxed mb-4">Colorado winters are no joke. When your furnace breaks down, we respond fast to get your heat running again. All brands, all models.</p>
+          <span class="text-accent font-semibold text-sm flex items-center gap-1">Learn More <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></span>
+        </a>
+        <a href="furnace-installation.html" class="service-card bg-white rounded-xl p-8 shadow-sm hover:shadow-xl border border-gray-100 block">
+          <div class="w-14 h-14 bg-orange-50 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          </div>
+          <h3 class="text-xl font-bold text-primary mb-2">Furnace Installation</h3>
+          <p class="text-gray-600 text-sm leading-relaxed mb-4">Time for a new furnace? We carry top brands and properly size every system to your home. Expert installation with manufacturer warranties honored.</p>
+          <span class="text-accent font-semibold text-sm flex items-center gap-1">Learn More <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></span>
+        </a>
+        <a href="hvac-maintenance.html" class="service-card bg-white rounded-xl p-8 shadow-sm hover:shadow-xl border border-gray-100 block">
+          <div class="w-14 h-14 bg-green-50 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+          </div>
+          <h3 class="text-xl font-bold text-primary mb-2">HVAC Maintenance</h3>
+          <p class="text-gray-600 text-sm leading-relaxed mb-4">Our Peak Plan keeps your system running at its best year-round. Preventive maintenance saves you money and prevents costly breakdowns.</p>
+          <span class="text-accent font-semibold text-sm flex items-center gap-1">Learn More <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></span>
+        </a>
+        <a href="emergency.html" class="service-card bg-primary rounded-xl p-8 shadow-sm hover:shadow-xl border border-primary block relative overflow-hidden">
+          <div class="absolute top-0 right-0 bg-accent text-white text-xs font-bold px-3 py-1 rounded-bl-lg">Contract Only</div>
+          <div class="w-14 h-14 bg-white/10 rounded-xl flex items-center justify-center mb-5">
+            <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold text-white mb-2">Emergency Service</h3>
+          <p class="text-blue-200 text-sm leading-relaxed mb-4">HVAC emergency? We are here when you need us most. Fast response times for heating and cooling emergencies across Northern Colorado.</p>
+          <span class="text-accent font-semibold text-sm flex items-center gap-1">Get Help Now <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY CHOOSE US ========== -->
+  <section id="about" class="py-20">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <span class="text-accent font-semibold text-sm uppercase tracking-wider">Why Choose Us</span>
+          <h2 class="font-heading text-3xl md:text-4xl font-extrabold text-primary mt-2 mb-6">Why Northern Colorado Trusts Mountain States Mechanical</h2>
+          <p class="text-gray-600 mb-8 leading-relaxed">We are not a franchise. We are not a call center. Mountain States Mechanical is owned and operated by Christopher Legerski right here in Windsor, CO. When you call us, you are calling your neighbor.</p>
+          <div class="space-y-4">
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-4 h-4 text-green-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <p class="font-bold text-primary">Locally Owned by Chris Legerski</p>
+                <p class="text-gray-500 text-sm">Not a franchise. A real person who stands behind every job.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-4 h-4 text-green-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <p class="font-bold text-primary">Upfront, Honest Pricing</p>
+                <p class="text-gray-500 text-sm">You will know the cost before we start. No hidden fees, no surprises.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-4 h-4 text-green-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <p class="font-bold text-primary">All Major Brands Serviced</p>
+                <p class="text-gray-500 text-sm">Carrier, Trane, Lennox, Goodman, Rheem, and more. We work on them all.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-4 h-4 text-green-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <p class="font-bold text-primary">Peak Plan Maintenance Savings</p>
+                <p class="text-gray-500 text-sm">Our maintenance program extends equipment life and cuts energy costs by up to 30%.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-6 h-6 rounded-full bg-green-100 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <svg class="w-4 h-4 text-green-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <p class="font-bold text-primary">BBB Accredited Business</p>
+                <p class="text-gray-500 text-sm">Verified trust. We have earned and maintained our BBB accreditation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-gradient-to-br from-primary to-primary-light rounded-2xl p-10 text-white">
+          <div class="text-center">
+            <div class="text-6xl font-black text-accent mb-2">4.9</div>
+            <div class="flex justify-center gap-1 mb-3">
+              <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-6 h-6 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+            <p class="text-blue-200 mb-8">Average rating from 127+ reviews</p>
+            <div class="grid grid-cols-3 gap-6 text-center">
+              <div>
+                <div class="text-3xl font-bold">500+</div>
+                <div class="text-blue-300 text-sm">Homes Served</div>
+              </div>
+              <div>
+                <div class="text-3xl font-bold">9</div>
+                <div class="text-blue-300 text-sm">Cities Covered</div>
+              </div>
+              <div>
+                <div class="text-3xl font-bold">100%</div>
+                <div class="text-blue-300 text-sm">Satisfaction</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICE AREAS ========== -->
+  <section id="locations" class="py-20 bg-warm">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center mb-14">
+        <span class="text-accent font-semibold text-sm uppercase tracking-wider">Service Areas</span>
+        <h2 class="font-heading text-3xl md:text-4xl font-extrabold text-primary mt-2">Proudly Serving Northern Colorado</h2>
+        <p class="text-gray-600 mt-4 max-w-2xl mx-auto">We provide heating, cooling, and HVAC maintenance services to homes and businesses throughout the Northern Colorado Front Range.</p>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+        <a href="locations/windsor.html" class="bg-white rounded-xl p-5 text-center shadow-sm hover:shadow-lg border border-gray-100 transition group">
+          <div class="w-10 h-10 bg-accent-light rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-accent transition">
+            <svg class="w-5 h-5 text-accent group-hover:text-white transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <p class="font-bold text-primary">Windsor</p>
+          <p class="text-xs text-gray-500 mt-1">Our Home Base</p>
+        </a>
+        <a href="locations/fort-collins.html" class="bg-white rounded-xl p-5 text-center shadow-sm hover:shadow-lg border border-gray-100 transition group">
+          <div class="w-10 h-10 bg-accent-light rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-accent transition">
+            <svg class="w-5 h-5 text-accent group-hover:text-white transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <p class="font-bold text-primary">Fort Collins</p>
+        </a>
+        <a href="locations/loveland.html" class="bg-white rounded-xl p-5 text-center shadow-sm hover:shadow-lg border border-gray-100 transition group">
+          <div class="w-10 h-10 bg-accent-light rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-accent transition">
+            <svg class="w-5 h-5 text-accent group-hover:text-white transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <p class="font-bold text-primary">Loveland</p>
+        </a>
+        <a href="locations/greeley.html" class="bg-white rounded-xl p-5 text-center shadow-sm hover:shadow-lg border border-gray-100 transition group">
+          <div class="w-10 h-10 bg-accent-light rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-accent transition">
+            <svg class="w-5 h-5 text-accent group-hover:text-white transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <p class="font-bold text-primary">Greeley</p>
+        </a>
+        <a href="locations/johnstown.html" class="bg-white rounded-xl p-5 text-center shadow-sm hover:shadow-lg border border-gray-100 transition group">
+          <div class="w-10 h-10 bg-accent-light rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-accent transition">
+            <svg class="w-5 h-5 text-accent group-hover:text-white transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <p class="font-bold text-primary">Johnstown</p>
+        </a>
+        <a href="locations/timnath.html" class="bg-white rounded-xl p-5 text-center shadow-sm hover:shadow-lg border border-gray-100 transition group">
+          <div class="w-10 h-10 bg-accent-light rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-accent transition">
+            <svg class="w-5 h-5 text-accent group-hover:text-white transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <p class="font-bold text-primary">Timnath</p>
+        </a>
+        <a href="locations/berthoud.html" class="bg-white rounded-xl p-5 text-center shadow-sm hover:shadow-lg border border-gray-100 transition group">
+          <div class="w-10 h-10 bg-accent-light rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-accent transition">
+            <svg class="w-5 h-5 text-accent group-hover:text-white transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <p class="font-bold text-primary">Berthoud</p>
+        </a>
+        <a href="locations/wellington.html" class="bg-white rounded-xl p-5 text-center shadow-sm hover:shadow-lg border border-gray-100 transition group">
+          <div class="w-10 h-10 bg-accent-light rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-accent transition">
+            <svg class="w-5 h-5 text-accent group-hover:text-white transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <p class="font-bold text-primary">Wellington</p>
+        </a>
+        <a href="locations/severance.html" class="bg-white rounded-xl p-5 text-center shadow-sm hover:shadow-lg border border-gray-100 transition group">
+          <div class="w-10 h-10 bg-accent-light rounded-lg flex items-center justify-center mx-auto mb-3 group-hover:bg-accent transition">
+            <svg class="w-5 h-5 text-accent group-hover:text-white transition" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <p class="font-bold text-primary">Severance</p>
+        </a>
+        <div class="bg-accent rounded-xl p-5 text-center shadow-sm border border-accent flex flex-col items-center justify-center">
+          <p class="font-bold text-white text-sm">And all of Northern Colorado</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section id="reviews" class="py-20">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center mb-14">
+        <span class="text-accent font-semibold text-sm uppercase tracking-wider">Customer Reviews</span>
+        <h2 class="font-heading text-3xl md:text-4xl font-extrabold text-primary mt-2">What Our Customers Say</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-xl p-8 shadow-sm border border-gray-100">
+          <div class="flex gap-1 mb-4">
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-gray-600 mb-6 leading-relaxed">"Our AC went out on the hottest day of the year. Chris and his team came out the same day and had us cool again by evening. Fair price, great work, and super friendly. We will not call anyone else."</p>
+          <div class="flex items-center gap-1.5">
+            <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white font-bold">M</div>
+            <div>
+              <p class="font-bold text-primary text-sm">Mike R.</p>
+              <p class="text-xs text-gray-500">Fort Collins, CO</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl p-8 shadow-sm border border-gray-100">
+          <div class="flex gap-1 mb-4">
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-gray-600 mb-6 leading-relaxed">"We signed up for the Peak Plan maintenance program and it has been worth every penny. Our energy bills dropped noticeably. The team is always on time, professional, and thorough. Highly recommend."</p>
+          <div class="flex items-center gap-1.5">
+            <div class="w-10 h-10 bg-accent rounded-full flex items-center justify-center text-white font-bold">S</div>
+            <div>
+              <p class="font-bold text-primary text-sm">Sarah T.</p>
+              <p class="text-xs text-gray-500">Windsor, CO</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl p-8 shadow-sm border border-gray-100">
+          <div class="flex gap-1 mb-4">
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-gray-600 mb-6 leading-relaxed">"Had Mountain States install a new furnace in our office building. The crew was professional from start to finish. They worked around our schedule and the pricing was exactly what they quoted. No surprises."</p>
+          <div class="flex items-center gap-1.5">
+            <div class="w-10 h-10 bg-primary-light rounded-full flex items-center justify-center text-white font-bold">D</div>
+            <div>
+              <p class="font-bold text-primary text-sm">David K.</p>
+              <p class="text-xs text-gray-500">Loveland, CO</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA BANNER ========== -->
+  <section class="bg-accent py-16">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h2 class="font-heading text-3xl md:text-4xl font-extrabold text-white mb-4">Do Not Wait Until It Breaks</h2>
+      <p class="text-white/80 text-lg mb-8 max-w-2xl mx-auto">Whether you need a repair, a new installation, or want to start saving with our Peak Plan maintenance program, we are ready to help. Schedule your service today.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="contact.html" class="bg-cta hover:bg-cta-hover text-white px-8 py-4 rounded-lg font-bold text-lg transition">
+          Schedule Service Today
+        </a>
+        <a href="tel:9705563249" class="border-2 border-white text-white hover:bg-white hover:text-accent px-8 py-4 rounded-lg font-bold text-lg transition">
+          Call 970-556-3249
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="bg-primary text-white">
+    <div class="max-w-7xl mx-auto px-4 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center">
+              <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+            </div>
+            <div>
+              <span class="font-bold text-lg">Mountain States</span><br>
+              <span class="text-blue-300 text-xs uppercase tracking-wider">Mechanical LLC</span>
+            </div>
+          </div>
+          <p class="text-blue-300 text-sm leading-relaxed mb-4">Locally owned and operated HVAC services for Northern Colorado. Keeping your home and business comfortable since day one.</p>
+          <div class="flex gap-3">
+            <a href="https://www.facebook.com/MountainStatesMechanical" target="_blank" rel="noopener noreferrer" class="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-accent transition" aria-label="Facebook">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Mountain+States+Mechanical+LLC+Windsor+CO" target="_blank" rel="noopener noreferrer" class="w-9 h-9 bg-white/10 rounded-lg flex items-center justify-center hover:bg-accent transition" aria-label="Google Business">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="font-bold text-lg mb-4">Quick Links</h4>
+          <ul class="space-y-2.5">
+            <li><a href="index.html" class="text-blue-300 hover:text-accent transition text-sm">Home</a></li>
+            <li><a href="about.html" class="text-blue-300 hover:text-accent transition text-sm">About Us</a></li>
+            <li><a href="#reviews" class="text-blue-300 hover:text-accent transition text-sm">Reviews</a></li>
+            <li><a href="contact.html" class="text-blue-300 hover:text-accent transition text-sm">Contact</a></li>
+            <li><a href="hvac-maintenance.html" class="text-blue-300 hover:text-accent transition text-sm">Peak Plan Maintenance</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-lg mb-4">Our Services</h4>
+          <ul class="space-y-2.5">
+            <li><a href="ac-repair.html" class="text-blue-300 hover:text-accent transition text-sm">AC Repair</a></li>
+            <li><a href="ac-installation.html" class="text-blue-300 hover:text-accent transition text-sm">AC Installation</a></li>
+            <li><a href="furnace-repair.html" class="text-blue-300 hover:text-accent transition text-sm">Furnace Repair</a></li>
+            <li><a href="furnace-installation.html" class="text-blue-300 hover:text-accent transition text-sm">Furnace Installation</a></li>
+            <li><a href="emergency.html" class="text-blue-300 hover:text-accent transition text-sm">Emergency Service</a></li>
+            <li><a href="commercial.html" class="text-blue-300 hover:text-accent transition text-sm">Commercial HVAC</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-lg mb-4">Contact Us</h4>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-accent mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <a href="tel:9705563249" class="text-blue-300 hover:text-accent transition text-sm">970-556-3249</a>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-accent mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span class="text-blue-300 text-sm">PO Box 310<br>Windsor, CO 80550</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-accent mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span class="text-blue-300 text-sm">Mon-Sat: 7AM-7PM<br>Emergency: 24/7 (contract customers)</span>
+            </li>
+          </ul>
+          <div class="mt-6 p-3 bg-white/5 rounded-lg inline-block">
+            <p class="text-xs text-blue-300">BBB Accredited Business</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-sm text-blue-400">
+        <p>&copy; 2026 Mountain States Mechanical LLC. All rights reserved.</p>
+        <div class="flex gap-4">
+          <a href="privacy-policy.html" class="hover:text-accent transition">Privacy Policy</a>
+          <a href="terms-of-service.html" class="hover:text-accent transition">Terms of Service</a>
+          <a href="sitemap.xml" class="hover:text-accent transition">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== STICKY MOBILE CTA ========== -->
+  <div id="sticky-cta" class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 p-3 md:hidden z-50 transform translate-y-full transition-transform duration-300">
+    <div class="flex gap-3">
+      <a href="tel:9705563249" class="flex-1 bg-primary text-white text-center py-3 rounded-lg font-semibold flex items-center justify-center gap-2">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        Call Now
+      </a>
+      <a href="contact.html" class="flex-1 bg-cta text-white text-center py-3 rounded-lg font-semibold">
+        Schedule Service
+      </a>
+    </div>
+  </div>
+
+  <script>
+    // Mobile menu toggle
+    document.getElementById('mobile-toggle').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    // Mobile services dropdown
+    document.getElementById('mobile-services-toggle').addEventListener('click', () => {
+      document.getElementById('mobile-services-menu').classList.toggle('hidden');
+      document.getElementById('mobile-services-toggle').querySelector('svg').classList.toggle('rotate-180');
+    });
+
+    // Sticky CTA on mobile
+    window.addEventListener('scroll', () => {
+      const cta = document.getElementById('sticky-cta');
+      if (window.scrollY > 600) {
+        cta.classList.remove('translate-y-full');
+      } else {
+        cta.classList.add('translate-y-full');
+      }
+    });
+
+    // Scroll animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+  <script src="js/effects.js"></script>
+</body>
+</html>
