@@ -125,6 +125,58 @@
   50% { transform: translate(5%, -5%); }
 }
 
+/* --- CTA Button Enhancements --- */
+
+/* Orange CTA buttons: glow + scale + shimmer */
+.bg-cta,
+[class*="bg-cta"] {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.bg-cta:hover,
+[class*="bg-cta"]:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 25px -5px rgba(244, 121, 32, 0.4), 0 0 15px rgba(244, 121, 32, 0.2);
+}
+
+.bg-cta:active,
+[class*="bg-cta"]:active {
+  transform: translateY(0px) scale(0.98);
+  box-shadow: 0 2px 8px rgba(244, 121, 32, 0.3);
+}
+
+/* Shimmer sweep across CTA buttons */
+.bg-cta::after,
+a[class*="bg-cta"]::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+  transition: none;
+  animation: ctaShimmer 4s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes ctaShimmer {
+  0%, 70%, 100% { left: -100%; }
+  85% { left: 150%; }
+}
+
+/* Ghost/outline buttons: subtle glow on hover */
+[class*="border-white"]:hover {
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+}
+
+/* Accent-colored links/buttons */
+.bg-accent:hover {
+  box-shadow: 0 8px 25px -5px rgba(41, 171, 226, 0.35);
+}
+
 /* --- Reduce motion for accessibility --- */
 @media (prefers-reduced-motion: reduce) {
   .bg-primary {
@@ -141,5 +193,14 @@
   }
   .notify-section::before {
     animation: none;
+  }
+  .bg-cta::after,
+  a[class*="bg-cta"]::after {
+    animation: none;
+    display: none;
+  }
+  .bg-cta:hover,
+  [class*="bg-cta"]:hover {
+    transform: none;
   }
 }

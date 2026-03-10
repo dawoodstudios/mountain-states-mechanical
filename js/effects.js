@@ -233,38 +233,38 @@
   }
 
   function renderWeatherBanner(temp, weatherInfo, tip, windSpeed) {
-    // Inject weather into the existing top utility bar instead of creating a new banner
-    var topBar = document.querySelector('.bg-primary');
-    if (!topBar) return;
-
-    var innerContainer = topBar.querySelector('.max-w-7xl');
-    if (!innerContainer) return;
-
-    // Find the phone link and emergency button area
-    // Insert weather snippet between phone and emergency CTA
-    var weatherSnippet = document.createElement('span');
-    weatherSnippet.className = 'hidden sm:flex items-center gap-2 text-blue-200 text-xs';
-    weatherSnippet.style.opacity = '0';
-    weatherSnippet.style.transition = 'opacity 0.5s ease';
-    weatherSnippet.innerHTML =
-      '<span class="text-blue-400">|</span>' +
-      '<span class="weather-icon">' + weatherInfo.icon + '</span>' +
-      '<span class="temp-display font-semibold text-white">' + temp + '\u00B0F</span>' +
-      '<span class="text-blue-300">' + weatherInfo.desc + '</span>';
-
-    // Try to insert after the phone link
-    var phoneLink = innerContainer.querySelector('a[href="tel:9705563249"]');
-    if (phoneLink) {
-      phoneLink.parentNode.insertBefore(weatherSnippet, phoneLink.nextSibling);
-    } else {
-      // Fallback: prepend to container
-      innerContainer.insertBefore(weatherSnippet, innerContainer.firstChild);
+    var basePath = '';
+    if (window.location.pathname.indexOf('/blog/') !== -1 || window.location.pathname.indexOf('/locations/') !== -1) {
+      basePath = '../';
     }
 
-    // Fade in
-    requestAnimationFrame(function() {
-      weatherSnippet.style.opacity = '1';
-    });
+    // Slim weather strip, visually distinct from utility bar
+    var strip = document.createElement('div');
+    strip.className = 'weather-strip';
+    strip.style.cssText = 'background:linear-gradient(90deg,#091b33,#0a1f3a,#091b33);border-bottom:1px solid rgba(41,171,226,0.1);opacity:0;transition:opacity 0.6s ease;';
+
+    strip.innerHTML = '<div class="max-w-7xl mx-auto px-4 py-1.5 flex items-center justify-between">' +
+      '<div class="flex items-center gap-2 text-xs text-blue-300">' +
+        '<span class="weather-icon text-sm">' + weatherInfo.icon + '</span>' +
+        '<span class="temp-display font-semibold text-white">' + temp + '\u00B0F</span>' +
+        '<span class="hidden sm:inline">' + weatherInfo.desc + '</span>' +
+        '<span class="hidden md:inline text-blue-400">Windsor, CO</span>' +
+        '<span class="text-blue-400/40 mx-1 hidden sm:inline">|</span>' +
+        '<span class="hidden sm:inline text-blue-200/80">' + tip.text + '</span>' +
+      '</div>' +
+      '<a href="' + basePath + tip.href + '" class="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-white/5 text-blue-200 hover:bg-white/10 hover:text-white transition hidden sm:inline-block">' +
+        tip.cta +
+      '</a>' +
+    '</div>';
+
+    // Insert after top utility bar
+    var topBar = document.querySelector('.bg-primary');
+    if (topBar && topBar.parentNode) {
+      topBar.parentNode.insertBefore(strip, topBar.nextSibling);
+      requestAnimationFrame(function() {
+        strip.style.opacity = '1';
+      });
+    }
   }
 
 
